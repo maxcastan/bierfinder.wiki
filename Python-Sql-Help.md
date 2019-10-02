@@ -1,0 +1,1 @@
+Python-MySQL Connection: https://pynative.com/python-mysql-database-connection/
